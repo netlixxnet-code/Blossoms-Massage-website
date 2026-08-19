@@ -1,0 +1,19 @@
+{
+  "name": "blossoms-massage-website",
+  "version": "1.0.0",
+  "description": "Blossoms Massage Spa website with Vercel Web Analytics",
+  "private": true,
+  "scripts": {
+    "deploy": "vercel deploy"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  },
+  "keywords": [
+    "massage",
+    "spa",
+    "nairobi"
+  ],
+  "author": "Blossoms Massage Spa",
+  "license": "UNLICENSED"
+}
